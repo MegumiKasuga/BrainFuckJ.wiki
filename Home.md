@@ -3,7 +3,7 @@
 [![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/MegumiKasuga/BrainFuckJ/wiki)
 [![zh-cn](https://img.shields.io/badge/lang-汉语-green.svg)](https://github.com/MegumiKasuga/BrainFuckJ/wiki/Home.zh-cn)
 
-Welcome to BrainFuckJ wiki，This wiki will help you build your mind-blowing BrainFuck program project.
+Welcome to BrainFuckJ wiki，This wiki will help you build your **mind-blowing** BrainFuck program project.
 
 ### About BrainFuck and its symbol set
 [A brief Introduction of BrainFuck and its symbol set.](https://github.com/MegumiKasuga/BrainFuckJ/wiki/AboutBrainFuck)
