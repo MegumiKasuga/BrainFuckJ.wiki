@@ -1,7 +1,7 @@
 # BrainFuckJ: 舒展你的大脑皮层
 [![brain-fuck](https://img.shields.io/badge/brain-fuck-blue.svg)]()
 [![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/MegumiKasuga/BrainFuckJ/wiki)
-[![zh-cn](https://img.shields.io/badge/lang-汉语-green.svg)](https://github.com/MegumiKasuga/BrainFuckJ/wiki/Home.zh-cn.md)
+[![zh-cn](https://img.shields.io/badge/lang-汉语-green.svg)](https://github.com/MegumiKasuga/BrainFuckJ/wiki/Home.zh-cn)
 
 欢迎来到 BrainFuckJ 百科，本百科将帮助您构建您**惊世骇俗**的 BrainFuck 程序项目。
 

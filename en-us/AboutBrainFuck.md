@@ -1,6 +1,6 @@
 # About BrainFuck
-[![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/MegumiKasuga/BrainFuckJ/wiki/en-us/AboutBrainFuck.md)
-[![zh-cn](https://img.shields.io/badge/lang-汉语-green.svg)](https://github.com/MegumiKasuga/BrainFuckJ/wiki/zh-cn/AboutBrainFuck.zh-cn.md)
+[![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/MegumiKasuga/BrainFuckJ/wiki/AboutBrainFuck)
+[![zh-cn](https://img.shields.io/badge/lang-汉语-green.svg)](https://github.com/MegumiKasuga/BrainFuckJ/wiki/AboutBrainFuck.zh-cn)
 ### Brief Introduction
 Brainfuck, abbreviated as BF, is an extremely minimal programming language created by Urban Müller in 1993.
 Its core concept is radical simplicity: constructing a fundamentally usable, Turing-complete programming language using the fewest possible semantic symbols.

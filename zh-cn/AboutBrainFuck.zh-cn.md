@@ -1,6 +1,6 @@
 # 关于BrainFuck
-[![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/MegumiKasuga/BrainFuckJ/wiki/en-us/AboutBrainFuck.md)
-[![zh-cn](https://img.shields.io/badge/lang-汉语-green.svg)](https://github.com/MegumiKasuga/BrainFuckJ/wiki/zh-cn/AboutBrainFuck.zh-cn.md)
+[![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/MegumiKasuga/BrainFuckJ/wiki/AboutBrainFuck)
+[![zh-cn](https://img.shields.io/badge/lang-汉语-green.svg)](https://github.com/MegumiKasuga/BrainFuckJ/wiki/AboutBrainFuck.zh-cn)
 ### 简明介绍
 Brainfuck，简称 BF，是一种极小化的程序语言，由 Urban Müller 在1993年创造。
 <br>它的核心思路是极简化，即使用最少的语义符号表达构建一个基本可用、图灵完备的编程语言。
