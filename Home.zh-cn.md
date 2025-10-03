@@ -6,7 +6,7 @@
 欢迎来到 BrainFuckJ 百科，本百科将帮助您构建您**惊世骇俗**的 BrainFuck 程序项目。
 
 ### 关于BrainFuck和它的符号集
-[BrainFuck语言及其符号集概述](https://github.com/MegumiKasuga/BrainFuckJ/wiki/zh-cn/AboutBrainFuck.zh-cn.md)
+[BrainFuck语言及其符号集概述](https://github.com/MegumiKasuga/BrainFuckJ/wiki/AboutBrainFuck.zh-cn)
 
 ### 关于如何将BrainFuckJ用于您的个人项目
-[BrainFuckJ嵌入式开发](https://github.com/MegumiKasuga/BrainFuckJ/wiki/zh-cn/EmbeddedDevelopment.zh-cn.md)
+[BrainFuckJ嵌入式开发](https://github.com/MegumiKasuga/BrainFuckJ/wiki/EmbeddedDevelopment.zh-cn)

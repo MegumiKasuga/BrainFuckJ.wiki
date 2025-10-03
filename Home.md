@@ -6,7 +6,7 @@
 Welcome to BrainFuckJ wiki，This wiki will help you build your mind-blowing BrainFuck program project.
 
 ### About BrainFuck and its symbol set
-[A brief Introduction of BrainFuck and its symbol set.](https://github.com/MegumiKasuga/BrainFuckJ/wiki/en-us/AboutBrainFuck.md)
+[A brief Introduction of BrainFuck and its symbol set.](https://github.com/MegumiKasuga/BrainFuckJ/wiki/AboutBrainFuck)
 
 ### About how to use BrainFuckJ in your own project
-[Use BrainFuckJ in your own project.](https://github.com/MegumiKasuga/BrainFuckJ/wiki/en-us/EmbeddedDevelopment.md)
+[Use BrainFuckJ in your own project.](https://github.com/MegumiKasuga/BrainFuckJ/wiki/EmbeddedDevelopment)
