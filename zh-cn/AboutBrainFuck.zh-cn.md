@@ -15,8 +15,8 @@ Brainfuck，简称 BF，是一种极小化的程序语言，由 Urban Müller �
 
 | 符号 | 意涵 | 用法 |
 |------|------|-----|
-| +     | cell\[pointer\] += 1                                                                                                          | [用法]() |
-| -     | cell\[pointer\] -= 1                                                                                                          | [用法]() |
+| +     | cell\[pointer\] += 1                                                                                                          | [用法](https://github.com/MegumiKasuga/BrainFuckJ/wiki/AddAndMinus.zh-cn) |
+| -     | cell\[pointer\] -= 1                                                                                                          | [用法](https://github.com/MegumiKasuga/BrainFuckJ/wiki/AddAndMinus.zh-cn) |
 | \<    | pointer -= 1                                                                                                                  | [用法]() |
 | \>    | pointer += 1                                                                                                                  | [用法]() |
 | [     | 若 cell\[pointer\] > 0, 运行循环; 否则, 跳到其所对应的 '\]' 后面一个符号处。                                                                        | [用法]() |

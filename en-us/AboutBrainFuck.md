@@ -18,8 +18,8 @@ BrainFuckJ is a Java interpreter implementation of BrainFuck. It supports custom
 
 | Symbol |Meaning | Usage |
 |--------|--------|-------|
-| +      | cell\[pointer\] += 1                                                                                                                                                          | [usage]()  |
-| -      | cell\[pointer\] -= 1                                                                                                                                                          | [usage]()  |
+| +      | cell\[pointer\] += 1                                                                                                                                                          | [usage](https://github.com/MegumiKasuga/BrainFuckJ/wiki/AddAndMinus)  |
+| -      | cell\[pointer\] -= 1                                                                                                                                                          | [usage](https://github.com/MegumiKasuga/BrainFuckJ/wiki/AddAndMinus)  |
 | \<     | pointer -= 1                                                                                                                                                                  | [usage]()  |
 | \>     | pointer += 1                                                                                                                                                                  | [usage]()  |
 | [      | loop on cell\[pointer\] > 0, else, jump to the symbol after its paired '\]'                                                                                                   | [usage]()  |
