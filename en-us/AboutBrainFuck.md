@@ -22,7 +22,7 @@ BrainFuckJ is a Java interpreter implementation of BrainFuck. It supports custom
 | -      | cell\[pointer\] -= 1                                                                                                                                                          | [usage](https://github.com/MegumiKasuga/BrainFuckJ/wiki/AddAndMinus)  |
 | \<     | pointer -= 1                                                                                                                                                                  | [usage]()  |
 | \>     | pointer += 1                                                                                                                                                                  | [usage]()  |
-| [      | loop on cell\[pointer\] > 0, else, jump to the symbol after its paired '\]'                                                                                                   | [usage]()  |
+| \[      | loop on cell\[pointer\] > 0, else, jump to the symbol after its paired '\]'                                                                                                   | [usage]()  |
 | \]      | loop end, jump to its paired loop head '\['                                                                                                                                   | [usage]()  |
 | ,      | cell\[pointer\] = input()<br>1. \<enter\> = 10<br>2. if (input.length == 1), input is converted to a char.<br>3. input.length > 1，a number between 0~255, error raised if NaN | [usage]()  |
 | .      | output(cell\[pointer\])                                                                                                                                                       | [usage]()  |
@@ -35,9 +35,9 @@ BrainFuckJ is a Java interpreter implementation of BrainFuck. It supports custom
 
 | Symbol | Meaning | Usage |
 |--------|---------|-------|
-| (      | cell\[pointer\] <<= 1                                                                                                                                                         | [usage]() |
-| )      | cell\[pointer\] >>= 1                                                                                                                                                         | [usage]() |
-| @      | cell\[pointer\] = 0                                                                                                                                                           | [usage]() |
+| (      | cell\[pointer\] <<= 1                                                                                                                                                         | [usage](https://github.com/MegumiKasuga/BrainFuckJ/wiki/AddAndMinus) |
+| )      | cell\[pointer\] >>= 1                                                                                                                                                         | [usage](https://github.com/MegumiKasuga/BrainFuckJ/wiki/AddAndMinus) |
+| @      | cell\[pointer\] = 0                                                                                                                                                           | [usage](https://github.com/MegumiKasuga/BrainFuckJ/wiki/AddAndMinus) |
 | ^      | pointer = cell\[pointer\]                                                                                                                                                     | [usage]() |
 | \|     | pointer = 0                                                                                                                                                                   | [usage]() |
 | !      | memory clear                                                                                                                                                                  | [usage]() |

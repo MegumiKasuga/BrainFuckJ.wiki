@@ -22,3 +22,28 @@
 
 减法-处理溢出：图解
 <br>![减法-处理溢出](https://github.com/MegumiKasuga/BrainFuckJ/wiki/gif/sub-overflow.gif)
+
+
+## 扩展集符号
+| 符号  |         意涵          |
+|-------|----------------------|
+| \(    | cell\[pointer\] <<= 1|
+| \)    | cell\[pointer\] >>= 1|
+|  @    | cell\[pointer\]  = 0 |
+### 符号: "\("
+该符号的用途是将当前内存单元里的值左移一位
+<br>(即`memory[pointer] <<= 1`)
+<br>![左移-图解](https://github.com/MegumiKasuga/BrainFuckJ/wiki/gif/lshift.gif)
+<br>![左移-溢出处理](https://github.com/MegumiKasuga/BrainFuckJ/wiki/gif/lshift-overflow.gif)
+
+
+
+### 符号: "\)"
+该符号的用途是将当前内存单元里的值右移一位
+<br>(即`memory[pointer] >>= 1`)
+<br>![右移-图解](https://github.com/MegumiKasuga/BrainFuckJ/wiki/gif/rshift.gif)
+
+### 符号: "@"
+该符号用于将当前内存单元里的值置为0
+<br>`memory[pointer] = 0`
+<br>![清零-图解](https://github.com/MegumiKasuga/BrainFuckJ/wiki/gif/set_zero.gif)
